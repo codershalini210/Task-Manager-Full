@@ -1,7 +1,8 @@
 const express = require("express")
 const app = express()
 const taskRoute = require("./routes/TaskRoute")
-
+const cors = require("cors")
+app.use(cors())
 const port = 3000
 const db = require("./config/connection")
 

@@ -16,6 +16,7 @@ module.exports.createTask = async (req,res)=>{
     }
 }
 module.exports.getAllTasks = async (req,res)=>{
+   console.log("getAllTasks called")
     try{
         let task = await TaskModel.find()
         return res.status(200).send({status:true,msg:"task list",data:task})
