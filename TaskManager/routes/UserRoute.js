@@ -43,4 +43,5 @@ router.post('/',upload.single('myfile'),async (req, res) => {
 userController.registerUser(req, res);
     // res.send('User registration endpoint');
 })
+router.post("/register",userController.registerUserWithEmail);
 module.exports = router;
