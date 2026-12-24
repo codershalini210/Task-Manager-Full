@@ -5,12 +5,16 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import AllTask from './AllTask'
 import AddTask from './AddTask'
-
+import Counter from './Counter'
+import {useSelector} from "react-redux"
 function App() {
 
+  const count = useSelector((store)=>store.counter.value)
   return (
     <>
-    <AddTask></AddTask>
+    no of items :  {count}
+   <Counter></Counter>
+    {/* <AddTask></AddTask> */}
    
     </>
   )
